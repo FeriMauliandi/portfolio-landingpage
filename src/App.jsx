@@ -1488,7 +1488,7 @@ export default function PersonalPortfolio() {
             {/* Viewer PDF */}
             <div className="flex-1 min-h-0 bg-[#E6F4EA]">
               <iframe
-                src="/cv.pdf#view=FitH&toolbar=0&navpanes=0"
+                src="/cv1.pdf#view=FitH&toolbar=0&navpanes=0"
                 title={t.hero.cvPreviewTitle}
                 className="w-full h-full border-0"
               />
